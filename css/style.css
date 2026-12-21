@@ -19,9 +19,6 @@ body {
     margin: 0;
 }
 
-/* =================================
-   2. HEADER
-================================= */
 
 .site-header {
     background: white;
@@ -86,9 +83,7 @@ body {
     font-weight: bold;
 }
 
-/* =================================
-   3. BANNER
-================================= */
+
 
 .hero-banner {
     position: relative;
@@ -149,9 +144,7 @@ body {
     color: white;
 }
 
-/* =================================
-   4. SẢN PHẨM
-================================= */
+
 
 #catalog {
     padding-top: 40px;
@@ -194,9 +187,9 @@ border-radius: 12px;
     font-weight: bold;
 }
 
-/* =================================
+/* 
    5. GIỎ HÀNG VÀ ĐẶT HÀNG
-================================= */
+ */
 
 .checkout {
     background: var(--section-bg);
@@ -271,9 +264,9 @@ border-radius: 12px;
     color: var(--primary-color);
 }
 
-/* =================================
+/* 
    6. FORM ĐẶT HÀNG
-================================= */
+ */
 
 #order-form {
     width: 100%;
@@ -323,9 +316,9 @@ border-radius: 12px;
     font-weight: 600;
 }
 
-/* =================================
+/* 
    7. FOOTER
-================================= */
+ */
 
 .site-footer {
     width: 100%;
@@ -375,9 +368,9 @@ border-radius: 12px;
     color: white !important;
 }
 
-/* =================================
+/* 
    8. RESPONSIVE
-================================= */
+*/
 
 @media (max-width: 767px) {
 

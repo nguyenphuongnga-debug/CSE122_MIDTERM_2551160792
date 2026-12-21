@@ -1,7 +1,7 @@
 
-/* =================================
+/* 
    1. DANH SÁCH SẢN PHẨM
-================================= */
+*/
 
 const products = {
     laptop: {
@@ -24,16 +24,16 @@ const products = {
 };
 
 
-/* =================================
+/* 
    2. KHAI BÁO GIỎ HÀNG
-================================= */
+*/
 
 let cart = {};
 
 
-/* =================================
+/* 
    3. LẤY PHẦN TỬ HTML
-================================= */
+ */
 
 const count = document.getElementById("count");
 const cartBody = document.getElementById("cart-body");
@@ -43,18 +43,18 @@ const orderForm = document.getElementById("order-form");
 const message = document.getElementById("message");
 
 
-/* =================================
+/* 
    4. ĐỊNH DẠNG TIỀN VIỆT NAM
-================================= */
+*/
 
 function formatMoney(number) {
     return number.toLocaleString("vi-VN") + " đ";
 }
 
 
-/* =================================
+/* 
    5. HIỂN THỊ GIỎ HÀNG
-================================= */
+ */
 
 function renderCart() {
 
@@ -123,9 +123,9 @@ function renderCart() {
 }
 
 
-/* =================================
+/* 
    6. THÊM SẢN PHẨM VÀO GIỎ
-================================= */
+ */
 
 document.querySelectorAll(".add-to-cart").forEach(function(button) {
 
@@ -151,9 +151,9 @@ document.querySelectorAll(".add-to-cart").forEach(function(button) {
 });
 
 
-/* =================================
+/* 
    7. TĂNG / GIẢM SỐ LƯỢNG
-================================= */
+ */
 
 function changeQuantity(id, number) {
 
@@ -167,9 +167,9 @@ function changeQuantity(id, number) {
 }
 
 
-/* =================================
+/* 
    8. XÓA MỘT SẢN PHẨM
-================================= */
+ */
 
 function removeProduct(id) {
 
@@ -179,9 +179,9 @@ function removeProduct(id) {
 }
 
 
-/* =================================
+/* 
    9. XÓA TOÀN BỘ GIỎ HÀNG
-================================= */
+ */
 
 clearButton.addEventListener("click", function() {
 
@@ -192,9 +192,9 @@ clearButton.addEventListener("click", function() {
 });
 
 
-/* =================================
+/* 
    10. XỬ LÝ ĐẶT HÀNG
-================================= */
+ */
 
 orderForm.addEventListener("submit", function(event) {
 
@@ -218,8 +218,8 @@ orderForm.addEventListener("submit", function(event) {
 });
 
 
-/* =================================
+/* 
    11. HIỂN THỊ GIỎ HÀNG BAN ĐẦU
-================================= */
+ */
 
 renderCart();
