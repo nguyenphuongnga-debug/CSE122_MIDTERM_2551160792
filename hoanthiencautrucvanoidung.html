@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+
+    
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <header class="bg-primary text-white py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <h3 class="mb-0">TechStore</h3>
+
+            <a href="#cart" class="btn btn-light">
+                Giỏ hàng (<span id="cartCount">0</span>)
+            </a>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="container py-5">
+        <div class="banner p-4 rounded">
+            <h1>Chào mừng đến TechStore</h1>
+            <p>Khám phá các thiết bị công nghệ mới nhất</p>
+            <a href="#catalog" class="btn btn-primary">Mua ngay</a>
+        </div>
+    </section>
+
+    <!-- TÌM KIẾM VÀ LỌC -->
+    <section class="container mb-4">
+        <h2 class="mb-3">Danh sách sản phẩm</h2>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <input
+                    type="text"
+                    id="query"
+                    class="form-control"
+                    placeholder="Tìm sản phẩm..."
+                >
+            </div>
+
+            <div class="col-12 col-md-4">
+                <select id="category" class="form-select">
+                    <option value="all">Tất cả danh mục</option>
+                    <option value="phone">Điện thoại</option>
+                    <option value="laptop">Laptop</option>
+                    <option value="accessory">Phụ kiện</option>
+                </select>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <select id="sort" class="form-select">
+                    <option value="default">Mặc định</option>
+                    <option value="asc">Giá tăng dần</option>
+                    <option value="desc">Giá giảm dần</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- SẢN PHẨM -->
+    <section class="container mb-5">
+        <div id="catalog" class="row g-4">
+            <!-- JavaScript hiển thị sản phẩm -->
+        </div>
+    </section>
+
+    <!-- GIỎ HÀNG -->
+    <section id="cart" class="container mb-5">
+        <div class="cart-box p-4">
+            <h2>Giỏ hàng của bạn</h2>
+
+            <div id="cartItems"></div>
+
+            <hr>
+
+            <div class="d-flex justify-content-between">
+                <h4>Tổng tiền:</h4>
+                <h4 id="cartTotal" class="text-primary">0đ</h4>
+            </div>
+
+            <button id="clearCart" class="btn btn-danger mt-3">
+                Xóa toàn bộ giỏ hàng
+            </button>
+        </div>
+    </section>
