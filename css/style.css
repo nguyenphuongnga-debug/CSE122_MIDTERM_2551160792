@@ -324,44 +324,91 @@ body {
     color: rgba(255, 255, 255, 0.7);
 }
 
-/* Responsive */
-@media (max-width: 767.98px) {
-    .hero-section {
-        height: 320px;
-    }
 
-    .hero-title {
-        font-size: 2rem;
-    }/* Ảnh logo TechStore */
-.header-logo img {
-    width: 180px;
-    height: auto;
+/* LOGO */
+.header-logo {
+    padding: 15px 0;
 }
 
-/* Phần banner */
-.banner {
-    background-image: url("../banner.jpg");
-    background-size: cover;
-    background-position: center;
-    padding: 80px 40px;
-    border-radius: 15px;
+.header-logo img {
+    width: 160px;
+    height: auto;
+    display: block;
+}
+
+/* BANNER */
+.hero-banner {
+    position: relative;
+    min-height: 350px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background-color: #092345;
+}
+
+/* ẢNH BANNER */
+.hero-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* LỚP PHỦ */
+.hero-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+/* CHỮ TRÊN BANNER */
+.hero-content {
+    position: relative;
+    z-index: 2;
     color: white;
 }
 
-/* Nút khám phá sản phẩm */
+.hero-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* NÚT XANH CHỮ TRẮNG */
 .btn-khampha {
     display: inline-block;
-    color: blue;
-    background-color: white;
-    border: 2px solid blue;
-    padding: 10px 20px;
+    background-color: #0757d8;
+    color: white;
+    border: 2px solid #0757d8;
+    padding: 12px 22px;
     border-radius: 10px;
     text-decoration: none;
 }
 
-/* Khi di chuột vào nút */
 .btn-khampha:hover {
-    background-color: blue;
+    background-color: #0645aa;
     color: white;
 }
+
+/* ĐIỆN THOẠI */
+@media (max-width: 767px) {
+    .hero-banner {
+        min-height: 280px;
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
 }
