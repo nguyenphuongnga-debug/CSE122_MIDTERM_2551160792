@@ -332,5 +332,36 @@ body {
 
     .hero-title {
         font-size: 2rem;
-    }
+    }/* Ảnh logo TechStore */
+.header-logo img {
+    width: 180px;
+    height: auto;
+}
+
+/* Phần banner */
+.banner {
+    background-image: url("../banner.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px;
+    border-radius: 15px;
+    color: white;
+}
+
+/* Nút khám phá sản phẩm */
+.btn-khampha {
+    display: inline-block;
+    color: blue;
+    background-color: white;
+    border: 2px solid blue;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* Khi di chuột vào nút */
+.btn-khampha:hover {
+    background-color: blue;
+    color: white;
+}
 }
