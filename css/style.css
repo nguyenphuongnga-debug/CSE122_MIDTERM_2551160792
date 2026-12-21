@@ -412,3 +412,68 @@ body {
         font-size: 28px;
     }
 }
+//* FOOTER TRÀN TOÀN MÀN HÌNH */
+.site-footer {
+    width: 100%;
+    background-color: #0757d8;
+    color: white;
+    padding: 35px 0 20px;
+    margin: 0;
+}
+
+/* NỘI DUNG FOOTER */
+.site-footer .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.footer-column h5 {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-column p,
+.footer-column a {
+    color: white;
+    font-size: 14px;
+}
+
+.footer-column ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column a {
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #dbeafe;
+}
+
+/* DÒNG CHỮ CUỐI FOOTER */
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    color: white;
+    border-top: 1px solid rgba(238, 234, 234, 0.986);
+    padding-top: 15px;
+    margin-top: 25px;
+}
+/* ÉP TOÀN BỘ CHỮ CUỐI FOOTER THÀNH MÀU TRẮNG */
+.site-footer .footer-bottom,
+.site-footer .footer-bottom *,
+.footer-bottom,
+.footer-bottom p,
+.footer-bottom span,
+.footer-bottom a {
+    color: #ffffff !important;
+}
