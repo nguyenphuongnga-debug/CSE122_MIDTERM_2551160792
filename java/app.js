@@ -55,3 +55,4 @@ function renderCart() {
     cartCount.innerText = tongSoLuong;
 
     total.innerText = tongTien.toLocaleString("vi-VN") + "đ";
+    
