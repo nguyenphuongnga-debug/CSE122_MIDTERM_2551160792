@@ -1,13 +1,5 @@
 /* Bài thi CSE122: viết CSS tại đây. */
-:root {
-    --primary-color: #0757d8;
-    --primary-hover: #0544ad;
-    --dark-bg: #092345;
-    --section-bg: #f1f5fc;
-    --text-main: #111827;
-    --text-muted: #6b7280;
-    --border-color: #e5e7eb;
-}
+
 :root {
     --primary-color: #0757d8;
     --primary-hover: #0544ad;
